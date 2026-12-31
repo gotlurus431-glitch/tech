@@ -1,5 +1,5 @@
 # Ask the user for their name
-name = input("What is your name? ")
+Peru = input("What is your name? ")
 
 # Print a personalized greeting
-print(f"Hello, {name}! Welcome to Python.")
+print(f"Hello, {peru}! Welcome to Python.")
